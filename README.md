@@ -1,5 +1,8 @@
 # Sprout
 
+A virtual creature that only thrives when *you* go outside — **on-device Gemma** gives it personality, the phone's light sensor feeds it real sunlight, and an HSV classifier verifies actual grass. Fully offline: no cloud, no account, no API key.
+
+
 A creature that needs you to go outside. On-device AI, sunlight detection, grass verification.
 
 Built for [Hacktoberfest 2026 — Week 1: Touch Grass](https://dev.to/challenges/hacktoberfest-week1-2026-10-05).
